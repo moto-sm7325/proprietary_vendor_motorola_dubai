@@ -3370,7 +3370,6 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.mcx.usecase.extension \
     camera.qcom \
     com.qti.chi.override \
-    libQ6MSFR_manager_stub \
     libRbsFlow \
     libaidenoiser \
     libaidenoiserv2 \
