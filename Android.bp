@@ -7921,6 +7921,44 @@ dex_import {
 }
 
 cc_prebuilt_binary {
+    name: "android.hardware.biometrics.face@1.0-service.faceauth",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.biometrics.face@1.0-service.faceauth",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "libui",
+                "libion",
+                "android.hardware.biometrics.face@1.0",
+                "vendor.qti.hardware.secureprocessor.common@1.0",
+                "vendor.qti.hardware.secureprocessor.config@1.0",
+                "vendor.qti.hardware.secureprocessor.device@1.0",
+                "vendor.qti.hardware.secureprocessor.common@1.0-helper",
+                "libcamera2ndk_vendor",
+                "libmediandk",
+                "libnativewindow",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
     name: "android.hardware.biometrics.fingerprint@2.1-service-ets",
     owner: "motorola",
     target: {
@@ -7980,6 +8018,43 @@ cc_prebuilt_binary {
                 "libbinder",
                 "motorola.hardware.camera.desktop@1.0",
                 "motorola.hardware.camera.desktop@2.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.qti.hardware.secureprocessor@1.0",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/vendor.qti.hardware.secureprocessor@1.0",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libhardware",
+                "libhidlbase",
+                "libbinder",
+                "libQSEEComAPI",
+                "vendor.qti.hardware.secureprocessor.common@1.0",
+                "vendor.qti.hardware.secureprocessor.config@1.0",
+                "vendor.qti.hardware.secureprocessor.device@1.0",
+                "vendor.qti.hardware.secureprocessor.common@1.0-helper",
                 "libc++",
                 "libc",
                 "libm",
