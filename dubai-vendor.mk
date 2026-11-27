@@ -3370,8 +3370,6 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.mcx.usecase.extension \
     camera.qcom \
     com.qti.chi.override \
-    libFace3DTA \
-    libFace3D_hlos \
     libQ6MSFR_manager_stub \
     libRbsFlow \
     libaidenoiser \
@@ -3408,7 +3406,6 @@ PRODUCT_PACKAGES += \
     libdualcam_optical_zoom_control \
     libdualcam_video_optical_zoom \
     libets_teeclient_v3 \
-    libface3d_dev \
     libipebpsstriping \
     libipebpsstriping170 \
     libjpege \
